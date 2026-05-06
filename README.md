@@ -1,1 +1,1 @@
-# Password-generator-
+# Password-generator-: A simple and customizable Password Generator built using modern web technologies. This tool helps users create strong, secure, and random passwords based on selected criteria such as length, uppercase letters, numbers, and special characters
